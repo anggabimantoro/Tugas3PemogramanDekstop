@@ -1,0 +1,4 @@
+Makanan|bakso|12000.00|utama
+Minuman|es teh|2000.00|dingin
+Diskon|siang membara|0.00|0.2
+

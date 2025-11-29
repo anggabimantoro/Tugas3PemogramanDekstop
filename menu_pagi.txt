@@ -1,0 +1,3 @@
+Makanan|soto ayam|30000.00|utama
+Minuman|susu|15000.00|dingin
+Diskon|pagi kenyang|0.00|0.2
